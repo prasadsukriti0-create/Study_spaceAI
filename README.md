@@ -1,15 +1,24 @@
-# StudySpace AI (Phase 1: scaffold)
+# StudySpace AI
 
-## Backend (Python 3.10+)
- cd backend
- python -m venv. venv
- source .venv/bin/activate                              # Windows:  .venv\Scripts\activate
- pip install -r requirements.txt
- uvicorn app.main:app --reload                          # http://localhost:8000/docs
+A study workspace where you can create and save notes. PDF upload and AI questions are planned.
 
- ## Frontend (Node 20.19+ or 22.12+), in a second terminal
- cd frontend
- npm install 
- npm run dev                                            # http://localhost;5173
+**Tech:** React, Vite, Tailwind CSS, Tiptap, FastAPI, SQLAlchemy, SQLite
 
-The sidebar footer shows whether the API and database are reachable.
+## Run the backend (Windows)
+
+```
+cd backend
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m uvicorn app.main:app --reload
+```
+
+## Run the frontend (second terminal)
+
+```
+cd frontend
+npm install
+npm run dev
+```
+
+Open http://localhost:5173
